@@ -12,8 +12,11 @@
 
 ## 状态
 
-项目刚起步，技术栈尚未确定。
+项目规划阶段。技术栈提案见 [docs/tech-stack.md](docs/tech-stack.md)。
 
-## 目录
+## 文档
 
-暂无代码，待技术选型后补充。
+- [开发规则](CONTRIBUTING.md)
+- [角色分工](docs/roles.md)
+- [上线目标与里程碑](docs/roadmap.md)
+- [技术栈提案](docs/tech-stack.md)
