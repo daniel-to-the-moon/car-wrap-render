@@ -1,0 +1,44 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.expo/
+dist/
+build/
+
+# iOS
+Pods/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.ipa
+
+# Android
+.gradle/
+local.properties
+*.apk
+*.aab
+captures/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins*
+.packages
+
+# 3D / photo working data
+*.tmp
+/tmp/
