@@ -3,8 +3,8 @@ import { renderRouter, screen } from 'expo-router/testing-library';
 import { useLocalSearchParams } from 'expo-router';
 import { Text } from 'react-native';
 
-import Cars from '../app/cars';
-import Home from '../app/index';
+import Cars from '@/app/cars';
+import Home from '@/app/index';
 
 function Capture() {
   const { carId } = useLocalSearchParams<{ carId: string }>();
