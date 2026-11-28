@@ -1,13 +1,13 @@
 # 开发规则
 
-> 适用于 morita 和所有 Claude 线程。目标是 **全程自动化**：除合并与发布外，所有环节都由 CI 和 Claude 线程自动完成。
+> 适用于 morita、Claude 和云端 GPT（Codex）。目标是 **全程自动化**：除合并与发布外，所有环节都由 CI、Claude（主脑 + 复杂任务）和 Codex（接单 + 评审）自动完成。
 
 角色分工见 [docs/roles.md](docs/roles.md)，里程碑见 [docs/roadmap.md](docs/roadmap.md)，技术栈见 [docs/tech-stack.md](docs/tech-stack.md)。
 
 ## 1. 分支
 
 - `main`：始终可发布，受保护，**禁止直接推送**，只能通过 PR 合并。
-- 功能分支：`<类型>/<简述>`，如 `feat/capture-outline`、`fix/render-fps`。Claude 线程使用系统分配的 `claude/...` 分支。
+- 功能分支：`<类型>/<简述>`，如 `feat/capture-outline`、`fix/render-fps`。Claude 使用系统分配的 `claude/...` 分支，Codex 使用 `codex/...` 分支。
 - 一个 Issue → 一个分支 → 一个 PR，PR 尽量 ≤ 400 行改动。
 - 合并方式：**Squash merge**，合并后删除分支。
 
@@ -30,8 +30,9 @@
 - 涉及界面或渲染的 PR **必须附截图或录屏**（CI 自动生成的真机/模拟器截图即可）。
 - 合并条件（全部满足）：
   1. CI 全绿（lint、类型检查、单元测试、e2e、构建）
-  2. 自动代码评审（Claude review）无未解决的阻断问题
-  3. morita 点击合并
+  2. Codex 自动代码评审无未解决的阻断问题
+  3. 涉及接口变更或核心模块（重建、渲染）的 PR，Claude 架构复核通过
+  4. morita 点击合并
 - 禁止为了让 CI 变绿而跳过、禁用或删除测试。
 
 ## 4. 代码风格
@@ -55,7 +56,7 @@
 
 ## 6. CI/CD（GitHub Actions）
 
-- **每个 PR**：lint → 类型检查 → 单元测试 → e2e（模拟器）→ 截图上传到 PR → 自动代码评审。
+- **每个 PR**：lint → 类型检查 → 单元测试 → e2e（模拟器）→ 截图上传到 PR → Codex 自动代码评审。
 - **合并到 `main`**：EAS 构建预览版，自动发到 TestFlight / Google Play 内部测试。
 - **发布**：打 `vX.Y.Z` 标签触发正式构建；**提交商店审核需 morita 批准**（GitHub Environment 审批）。
 - 版本号遵循语义化版本；`CHANGELOG.md` 由提交信息自动生成。
