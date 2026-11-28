@@ -24,6 +24,18 @@
       "favicon": "./assets/favicon.png"
     },
     "scheme": "carwrap",
-    "plugins": ["expo-router"]
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-asset",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": false,
+          "savePhotosPermission": "保存海报到相册",
+          "granularPermissions": []
+        }
+      ]
+    ]
   }
 }
