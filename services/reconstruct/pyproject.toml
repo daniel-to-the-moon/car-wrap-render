@@ -5,6 +5,8 @@ description = "车型模板 + 四视图照片对齐的重建服务"
 requires-python = ">=3.12"
 dependencies = [
   "fastapi>=0.115",
+  "numpy>=2",
+  "opencv-python-headless>=4.11",
   "pydantic>=2.8",
   "python-multipart>=0.0.9",
   "uvicorn[standard]>=0.30",
