@@ -24,6 +24,16 @@
       "favicon": "./assets/favicon.png"
     },
     "scheme": "carwrap",
-    "plugins": ["expo-router"]
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "用于拍摄车辆照片以生成 3D 模型",
+          "enableMicrophonePermission": false
+        }
+      ],
+      "expo-asset"
+    ]
   }
 }
