@@ -1,0 +1,367 @@
+[
+  {
+    "id": "racing-01",
+    "name": "赤焰赛道",
+    "texture": "racing-01/texture.png",
+    "thumbnail": "racing-01/thumbnail.png",
+    "palette": [
+      "#171820",
+      "#CE2537",
+      "#FFF0E0"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "racing-02",
+    "name": "蓝白冲刺",
+    "texture": "racing-02/texture.png",
+    "thumbnail": "racing-02/thumbnail.png",
+    "palette": [
+      "#104285",
+      "#48B9DC",
+      "#F6F6EC"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "racing-03",
+    "name": "金色终点",
+    "texture": "racing-03/texture.png",
+    "thumbnail": "racing-03/thumbnail.png",
+    "palette": [
+      "#202520",
+      "#D9A33D",
+      "#FBDF91"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "racing-04",
+    "name": "珊瑚弯道",
+    "texture": "racing-04/texture.png",
+    "thumbnail": "racing-04/thumbnail.png",
+    "palette": [
+      "#30203C",
+      "#ED735E",
+      "#FFCCAA"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "racing-05",
+    "name": "银翼竞速",
+    "texture": "racing-05/texture.png",
+    "thumbnail": "racing-05/thumbnail.png",
+    "palette": [
+      "#1C2337",
+      "#909AAC",
+      "#DCE8F2"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "camo-01",
+    "name": "松林迷彩",
+    "texture": "camo-01/texture.png",
+    "thumbnail": "camo-01/thumbnail.png",
+    "palette": [
+      "#21382F",
+      "#496549",
+      "#84936B",
+      "#BDB28E"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "camo-02",
+    "name": "沙丘迷彩",
+    "texture": "camo-02/texture.png",
+    "thumbnail": "camo-02/thumbnail.png",
+    "palette": [
+      "#564234",
+      "#987251",
+      "#C8A87E",
+      "#E5D1AC"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "camo-03",
+    "name": "极地迷彩",
+    "texture": "camo-03/texture.png",
+    "thumbnail": "camo-03/thumbnail.png",
+    "palette": [
+      "#3D5362",
+      "#7C9DA4",
+      "#BBD3D2",
+      "#EAF3EF"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "camo-04",
+    "name": "都市迷彩",
+    "texture": "camo-04/texture.png",
+    "thumbnail": "camo-04/thumbnail.png",
+    "palette": [
+      "#26272D",
+      "#434752",
+      "#767E89",
+      "#B1BAC4"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "camo-05",
+    "name": "暮紫迷彩",
+    "texture": "camo-05/texture.png",
+    "thumbnail": "camo-05/thumbnail.png",
+    "palette": [
+      "#30243D",
+      "#645271",
+      "#A56D86",
+      "#D5A4A7"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "geometry-01",
+    "name": "日落折面",
+    "texture": "geometry-01/texture.png",
+    "thumbnail": "geometry-01/thumbnail.png",
+    "palette": [
+      "#302A48",
+      "#B55068",
+      "#F9A158"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "geometry-02",
+    "name": "海盐拼角",
+    "texture": "geometry-02/texture.png",
+    "thumbnail": "geometry-02/thumbnail.png",
+    "palette": [
+      "#193E55",
+      "#3DA6AD",
+      "#DBEBDC"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "geometry-03",
+    "name": "黄铜切面",
+    "texture": "geometry-03/texture.png",
+    "thumbnail": "geometry-03/thumbnail.png",
+    "palette": [
+      "#332A25",
+      "#AC7139",
+      "#F4CB78"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "geometry-04",
+    "name": "蓝莓晶格",
+    "texture": "geometry-04/texture.png",
+    "thumbnail": "geometry-04/thumbnail.png",
+    "palette": [
+      "#242046",
+      "#5949A6",
+      "#B59BEF"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "geometry-05",
+    "name": "翡翠切片",
+    "texture": "geometry-05/texture.png",
+    "thumbnail": "geometry-05/thumbnail.png",
+    "palette": [
+      "#163A35",
+      "#22796C",
+      "#7DC299"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "gradient-01",
+    "name": "日出渐层",
+    "texture": "gradient-01/texture.png",
+    "thumbnail": "gradient-01/thumbnail.png",
+    "palette": [
+      "#351A53",
+      "#DD526F",
+      "#FFD08E"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "gradient-02",
+    "name": "深海渐层",
+    "texture": "gradient-02/texture.png",
+    "thumbnail": "gradient-02/thumbnail.png",
+    "palette": [
+      "#0B1C38",
+      "#17697A",
+      "#A8E1CE"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "gradient-03",
+    "name": "玫瑰渐层",
+    "texture": "gradient-03/texture.png",
+    "thumbnail": "gradient-03/thumbnail.png",
+    "palette": [
+      "#451431",
+      "#B74383",
+      "#FBD7C8"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "gradient-04",
+    "name": "极光渐层",
+    "texture": "gradient-04/texture.png",
+    "thumbnail": "gradient-04/thumbnail.png",
+    "palette": [
+      "#1E205E",
+      "#366EB5",
+      "#9FE9C1"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "gradient-05",
+    "name": "沙漠渐层",
+    "texture": "gradient-05/texture.png",
+    "thumbnail": "gradient-05/thumbnail.png",
+    "palette": [
+      "#52262C",
+      "#BA6E49",
+      "#F7DE9B"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "streamline-01",
+    "name": "潮汐流线",
+    "texture": "streamline-01/texture.png",
+    "thumbnail": "streamline-01/thumbnail.png",
+    "palette": [
+      "#132B48",
+      "#2FB7BA",
+      "#BCD8D4"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "streamline-02",
+    "name": "橙色气流",
+    "texture": "streamline-02/texture.png",
+    "thumbnail": "streamline-02/thumbnail.png",
+    "palette": [
+      "#341C2D",
+      "#E55D35",
+      "#FFB77B"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "streamline-03",
+    "name": "高山风迹",
+    "texture": "streamline-03/texture.png",
+    "thumbnail": "streamline-03/thumbnail.png",
+    "palette": [
+      "#223531",
+      "#729E83",
+      "#DDDEB6"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "streamline-04",
+    "name": "紫夜流光",
+    "texture": "streamline-04/texture.png",
+    "thumbnail": "streamline-04/thumbnail.png",
+    "palette": [
+      "#211C42",
+      "#8875D3",
+      "#E1C1FE"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "streamline-05",
+    "name": "冰河曲线",
+    "texture": "streamline-05/texture.png",
+    "thumbnail": "streamline-05/thumbnail.png",
+    "palette": [
+      "#18374B",
+      "#5599BB",
+      "#C7E8F1"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "grid-01",
+    "name": "薄荷圆点",
+    "texture": "grid-01/texture.png",
+    "thumbnail": "grid-01/thumbnail.png",
+    "palette": [
+      "#19372F",
+      "#5DAB8C",
+      "#C6E2B9"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "grid-02",
+    "name": "蜜柚方格",
+    "texture": "grid-02/texture.png",
+    "thumbnail": "grid-02/thumbnail.png",
+    "palette": [
+      "#442833",
+      "#EF826D",
+      "#FCD493"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "grid-03",
+    "name": "夜蓝星点",
+    "texture": "grid-03/texture.png",
+    "thumbnail": "grid-03/thumbnail.png",
+    "palette": [
+      "#191D3B",
+      "#727AC4",
+      "#D5DBF6"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "grid-04",
+    "name": "银灰网格",
+    "texture": "grid-04/texture.png",
+    "thumbnail": "grid-04/thumbnail.png",
+    "palette": [
+      "#2A2F37",
+      "#697584",
+      "#C8D0D4"
+    ],
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "grid-05",
+    "name": "洋红点阵",
+    "texture": "grid-05/texture.png",
+    "thumbnail": "grid-05/thumbnail.png",
+    "palette": [
+      "#46233F",
+      "#C9598C",
+      "#FFE2CC"
+    ],
+    "license": "CC0-1.0"
+  }
+]
