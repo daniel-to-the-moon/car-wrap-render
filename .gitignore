@@ -42,3 +42,9 @@ captures/
 # 3D / photo working data
 *.tmp
 /tmp/
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

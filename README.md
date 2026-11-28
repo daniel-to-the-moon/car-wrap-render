@@ -12,7 +12,14 @@
 
 ## 状态
 
-项目规划阶段。技术栈提案见 [docs/tech-stack.md](docs/tech-stack.md)。
+MVP 开发中（阶段一）。技术栈提案见 [docs/tech-stack.md](docs/tech-stack.md)。
+
+## 目录
+
+- `app/`：Expo + TypeScript 移动端
+- `services/reconstruct/`：Python 重建服务
+- `assets/`：车型包与拉花图案
+- `docs/interfaces/`：跨模块接口约定；`docs/decisions/`：架构决策（ADR）
 
 ## 文档
 
