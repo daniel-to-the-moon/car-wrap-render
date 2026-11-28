@@ -4,3 +4,4 @@
 
 | 路径 | 来源 | 作者 | 授权 |
 | --- | --- | --- | --- |
+| `assets/patterns/` | 程序生成 | car-wrap-render | CC0 |
